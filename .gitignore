@@ -1,0 +1,76 @@
+```gitignore
+# ======================================================
+# BPlusTree
+# Python .gitignore
+# ======================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Environment Variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated Reports
+bplustree_report.txt
+bplustree_report.md
+bplustree_report.json
+
+# Future Exports
+*.pdf
+*.html
+*.png
+*.svg
+
+# Databases
+*.db
+*.sqlite3
+```
